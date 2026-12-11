@@ -131,7 +131,7 @@ extends:
             inputs:
               version: 'v0.24.2'
             env:
-              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/mseng/PipelineTools/_packaging/PipelineTools_PublicPackages/npm/registry/
+              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/artifacts-public/AzurePipelines/_packaging/google-play/npm/registry/
               NPM_CONFIG_USERCONFIG: $(Build.SourcesDirectory)/.npmrc
 
           - script: tfx --version
@@ -163,7 +163,7 @@ extends:
             inputs:
               version: 'v0.24.2'
             env:
-              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/mseng/PipelineTools/_packaging/PipelineTools_PublicPackages/npm/registry/
+              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/artifacts-public/AzurePipelines/_packaging/google-play/npm/registry/
               NPM_CONFIG_USERCONFIG: $(Build.SourcesDirectory)/.npmrc
 
           - task: 1ES.PublishAzureDevOpsExtension@1
@@ -203,7 +203,7 @@ extends:
             inputs:
               version: 'v0.24.2'
             env:
-              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/mseng/PipelineTools/_packaging/PipelineTools_PublicPackages/npm/registry/
+              NPM_CONFIG_REGISTRY: https://pkgs.dev.azure.com/artifacts-public/AzurePipelines/_packaging/google-play/npm/registry/
               NPM_CONFIG_USERCONFIG: $(Build.SourcesDirectory)/.npmrc
 
           - task: 1ES.PublishAzureDevOpsExtension@1
