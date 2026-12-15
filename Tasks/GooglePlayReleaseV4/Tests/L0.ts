@@ -11,6 +11,10 @@ describe('L0 Suite GooglePlayReleaseV4', function () {
         require('./L0_googleutil');
     });
 
+    describe('Metadata helper tests', function() {
+        require('./L0_metadataHelper');
+    });
+
     describe('Google Play dedicated endpoints', function () {
         require('./L0GoogleEndpoints');
     });
