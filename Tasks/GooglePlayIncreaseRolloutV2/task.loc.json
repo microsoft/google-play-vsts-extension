@@ -16,7 +16,7 @@
     "Minor": "285",
     "Patch": "0"
   },
-  "minimumAgentVersion": "2.182.1",
+  "minimumAgentVersion": "4.265.1",
   "instanceNameFormat": "ms-resource:loc.instanceNameFormat",
   "inputs": [
     {
@@ -86,18 +86,6 @@
     }
   ],
   "execution": {
-    "Node10": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
-    "Node16": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
-    "Node20_1": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
     "Node24": {
       "target": "google-play-increase-rollout.js",
       "argumentFormat": ""
