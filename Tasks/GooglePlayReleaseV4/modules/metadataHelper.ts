@@ -1,9 +1,11 @@
 import * as fs from 'fs';
 import * as path from 'path';
-import { JSDOM } from 'jsdom';
 import * as tl from 'azure-pipelines-task-lib/task';
 
 import { androidpublisher_v3 as pub3 } from 'googleapis';
+
+// Describe only the JSDOM API used here; its upstream typings require package export resolution.
+const { JSDOM }: { JSDOM: new (html: string) => { window: { document: Document } } } = require('jsdom');
 
 /**
  * Uploads change log files if specified for all the version codes in the update
@@ -22,12 +24,11 @@ export async function getCommonReleaseNotes(languageCode: string, changelogFile:
 
         if (changelog) {
             if (releaseNotesContainLanguageTags) {
-                for (const node of new JSDOM(changelog).window.document.body.childNodes.values()) {
-                    const language = node['tagName'];
+                for (const node of Array.from(new JSDOM(changelog).window.document.body.children)) {
                     const text = node.textContent.trim();
 
-                    if (language && text) {
-                        releaseNotes.push({ language, text });
+                    if (text) {
+                        releaseNotes.push({ language: node.tagName, text });
                     }
                 }
             } else {

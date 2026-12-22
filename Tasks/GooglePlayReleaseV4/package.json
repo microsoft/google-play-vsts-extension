@@ -2,7 +2,6 @@
   "name": "google-play-release-v4",
   "version": "1.0.0",
   "dependencies": {
-    "@types/jsdom": "^21.1.7",
     "@types/mocha": "^9.0.0",
     "@types/node": "^24.10.0",
     "azure-pipelines-task-lib": "^5.283.3",
