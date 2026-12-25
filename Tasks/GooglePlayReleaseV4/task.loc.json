@@ -14,10 +14,10 @@
   "demands": [],
   "version": {
     "Major": "4",
-    "Minor": "281",
+    "Minor": "285",
     "Patch": "0"
   },
-  "minimumAgentVersion": "2.182.1",
+  "minimumAgentVersion": "4.265.1",
   "instanceNameFormat": "ms-resource:loc.instanceNameFormat",
   "groups": [
     {
@@ -339,18 +339,6 @@
     }
   ],
   "execution": {
-    "Node10": {
-      "target": "main.js",
-      "argumentFormat": ""
-    },
-    "Node16": {
-      "target": "main.js",
-      "argumentFormat": ""
-    },
-    "Node20_1": {
-      "target": "main.js",
-      "argumentFormat": ""
-    },
     "Node24": {
       "target": "main.js",
       "argumentFormat": ""
@@ -373,6 +361,7 @@
     "FoundImageAtPath": "ms-resource:loc.messages.FoundImageAtPath",
     "FoundNativeDeobfuscationFile": "ms-resource:loc.messages.FoundNativeDeobfuscationFile",
     "GetNewEditAfterAuth": "ms-resource:loc.messages.GetNewEditAfterAuth",
+    "AccessTokenNotFound": "ms-resource:loc.messages.AccessTokenNotFound",
     "ImageDirNotFound": "ms-resource:loc.messages.ImageDirNotFound",
     "ImageTypeNotFound": "ms-resource:loc.messages.ImageTypeNotFound",
     "IncorrectVersionCodeFilter": "ms-resource:loc.messages.IncorrectVersionCodeFilter",

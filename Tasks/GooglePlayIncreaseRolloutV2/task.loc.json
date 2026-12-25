@@ -13,10 +13,10 @@
   ],
   "version": {
     "Major": "2",
-    "Minor": "281",
+    "Minor": "285",
     "Patch": "0"
   },
-  "minimumAgentVersion": "2.182.1",
+  "minimumAgentVersion": "4.265.1",
   "instanceNameFormat": "ms-resource:loc.instanceNameFormat",
   "inputs": [
     {
@@ -86,18 +86,6 @@
     }
   ],
   "execution": {
-    "Node10": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
-    "Node16": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
-    "Node20_1": {
-      "target": "google-play-increase-rollout.js",
-      "argumentFormat": ""
-    },
     "Node24": {
       "target": "google-play-increase-rollout.js",
       "argumentFormat": ""
@@ -114,6 +102,7 @@
     "JsonKeyFileNotFound": "ms-resource:loc.messages.JsonKeyFileNotFound",
     "EndpointNotFound": "ms-resource:loc.messages.EndpointNotFound",
     "Authenticating": "ms-resource:loc.messages.Authenticating",
+    "AccessTokenNotFound": "ms-resource:loc.messages.AccessTokenNotFound",
     "GetTrackRolloutInfo": "ms-resource:loc.messages.GetTrackRolloutInfo",
     "CurrentUserFrac": "ms-resource:loc.messages.CurrentUserFrac",
     "RolloutFracUpdate": "ms-resource:loc.messages.RolloutFracUpdate",

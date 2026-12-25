@@ -8,6 +8,8 @@ This extension contains a set of deployment tasks which allow you to automate th
 
 This extension supports Visual Studio Team Services (VSTS) and Team Foundation Server (TFS) 2017 and later.
 
+All Google Play tasks require Azure Pipelines agent **4.265.1 or later** and use the agent's built-in Node.js 24 runner. The Promote and Increase Rollout tasks also retain a PowerShell handler; it runs `node` from `PATH`, so ensure that resolves to Node.js 24 if that handler is selected.
+
 In order to automate the release of app updates to the Google Play store, you need to have manually released at least one version through the [Google Play Developer Console](https://play.google.com/apps/publish/). Additionally, you need to create a service account that is authorized to manage your app(s) releases on your behalf and can be used to authenticate "headlessly" from your VSTS build/release definitions. If you haven't already done so, then perform the following steps to create a service account:
 > For a more in depth guide [click this link](https://docs.microsoft.com/en-us/appcenter/distribution/stores/googleplay).
 

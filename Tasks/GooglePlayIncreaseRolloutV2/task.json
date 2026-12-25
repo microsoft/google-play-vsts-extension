@@ -13,10 +13,10 @@
     ],
     "version": {
         "Major": "2",
-        "Minor": "281",
+        "Minor": "285",
         "Patch": "0"
     },
-    "minimumAgentVersion": "2.182.1",
+    "minimumAgentVersion": "4.265.1",
     "instanceNameFormat": "Increase $(packageName) rollout fraction to $(userFraction)",
     "inputs": [
         {
@@ -86,18 +86,6 @@
         }
     ],
     "execution": {
-        "Node10": {
-            "target": "google-play-increase-rollout.js",
-            "argumentFormat": ""
-        },
-        "Node16": {
-            "target": "google-play-increase-rollout.js",
-            "argumentFormat": ""
-        },
-        "Node20_1": {
-            "target": "google-play-increase-rollout.js",
-            "argumentFormat": ""
-        },
         "Node24": {
             "target": "google-play-increase-rollout.js",
             "argumentFormat": ""
@@ -114,6 +102,7 @@
         "JsonKeyFileNotFound": "The service account JSON key file could not be found.",
         "EndpointNotFound": "The service connection could not be found.",
         "Authenticating": "Authenticating with Google Play",
+        "AccessTokenNotFound": "Google Play authentication did not return an access token.",
         "GetTrackRolloutInfo": "Getting information for track rollout",
         "CurrentUserFrac": "Current user fraction: %s",
         "RolloutFracUpdate": "Rollout fraction updated!",
